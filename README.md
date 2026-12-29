@@ -1,5 +1,3 @@
-
-
 <div align="center">
   <img
     width="100%"
@@ -9,10 +7,10 @@
 
   <br/>
 
-  <img
-    src="https://readme-typing-svg.demolab.com?font=Montserrat&weight=600&size=25&duration=3500&pause=1200&color=23395B&center=true&vCenter=true&width=850&height=65&lines=Computer+Engineer;Technology+Enthusiast;AI+%26+Machine+Learning+Explorer;Cybersecurity+Enthusiast;Software+Developer"
-    alt="Professional titles"
-  />
+ <img
+  src="https://readme-typing-svg.demolab.com?font=Montserrat&weight=600&size=25&duration=5000&pause=2500&color=23395B&center=true&vCenter=true&width=900&height=65&lines=%F0%9F%92%BB+Computer+Engineer;%E2%9C%A8+Technology+Enthusiast;%F0%9F%A4%96+AI+%26+Machine+Learning+Explorer;%F0%9F%94%90+Cybersecurity+Enthusiast;%F0%9F%9A%80+Software+Developer"
+  alt="Professional titles"
+/>
 </div>
 
 
