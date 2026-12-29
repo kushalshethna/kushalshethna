@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Segoe+UI&weight=600&size=28&duration=4000&pause=2500&color=23395B&center=true&vCenter=true&width=850&height=70&lines=Computer+Engineer;Technology+Enthusiast;AI+%26+Machine+Learning+Explorer;Cybersecurity+Enthusiast;Software+Developer" />
+</p>
+
 # Hi, I'm Kushal Shethna 👋
 
 ### Computer Engineer | Technology Enthusiast | Lifelong Learner
