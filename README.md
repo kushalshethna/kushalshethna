@@ -28,7 +28,7 @@ I enjoy exploring ideas, solving challenging problems, and building practical so
 
 ### What You'll Find Here
 
-A collection of projects, experiments, and technical explorations that reflect my learning journey, creativity, and approach to solving real-world problems.
+Practical projects, hands-on experiments, and innovative solutions built through continuous learning and exploration.
 
 ### My Approach
 
