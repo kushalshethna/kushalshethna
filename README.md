@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1200&color=36BCF7&center=true&vCenter=true&width=650&lines=Computer+Engineer;Technology+Enthusiast;AI+%26+Machine+Learning+Explorer;Cybersecurity+Enthusiast" alt="Typing SVG" />
+  <img src="banner.gif" width="100%" alt="Kushal Shethna - Animated Profile Banner">
 </p>
 
 # Hi, I'm Kushal Shethna 👋
