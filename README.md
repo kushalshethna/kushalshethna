@@ -15,15 +15,17 @@
 
 ## Turning Curiosity Into Technology.
 
-I enjoy exploring ideas, solving challenging problems, and building practical solutions through technology. This profile is a collection of my projects, experiments, and continuous learning across the evolving world of computing.
+
+I explore emerging technologies, solve practical problems, and build meaningful solutions through hands-on projects and continuous learning.
+
 
 ### Areas of Interest
 
-- Artificial Intelligence & Machine Learning
-- Cybersecurity & Information Security
-- Software Development & Engineering
-- Data Science & Analytics
-- Emerging Technologies & Innovation
+- 🤖 Artificial Intelligence & Machine Learning
+- 🔐 Cybersecurity & Information Security
+- 💻 Software Development & Engineering
+- 📊 Data Science & Analytics
+- 🚀 Emerging Technologies & Innovation
 
 ### What You'll Find Here
 
