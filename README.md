@@ -1,9 +1,11 @@
 
+
 <div align="center">
   <img
     width="100%"
-    src="https://capsule-render.vercel.app/api?type=waving&color=0:f8f5ef,50:e8dfcf,100:c9b895&height=180&section=header&text=Kushal%20Shethna&fontSize=44&fontColor=23395B&fontAlign=50&fontAlignY=42&font=Montserrat&animation=twinkling"
+    src="https://capsule-render.vercel.app/api?type=waving&color=0:f8f5ef,50:e8dfcf,100:c9b895&height=180&section=header&text=Kushal%20Shethna&fontSize=44&fontColor=23395B&fontAlign=50&fontAlignY=42&font=Montserrat"
   />
+</div>
 
   <br/>
 
