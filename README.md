@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hi, I'm Kushal Shethna 👋
 
-<!--
-**kushalshethna/kushalshethna** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Computer Engineer | Technology Enthusiast | Lifelong Learner
 
-Here are some ideas to get you started:
+I'm passionate about technology, problem-solving, and building solutions that make a meaningful impact. I enjoy exploring different areas of computing, experimenting with new technologies, and turning ideas into practical implementations.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Areas of Interest
+
+- Artificial Intelligence & Machine Learning
+- Cybersecurity & Information Security
+- Software Development & Engineering
+- Data Science & Analytics
+- Emerging Technologies & Innovation
+
+### What You'll Find Here
+
+A collection of projects, experiments, and technical explorations that reflect my learning journey, creativity, and approach to solving real-world problems.
+
+### My Approach
+
+Learn continuously. Experiment thoughtfully. Build meaningfully.
+
+### Let's Connect
+
+[LinkedIn](www.linkedin.com/in/kushal-shethna-35b197247) · [GitHub](https://github.com/kushalshethna)
