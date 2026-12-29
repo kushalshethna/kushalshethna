@@ -13,11 +13,10 @@
   />
 </div>
 
-# Hi, I'm Kushal Shethna 👋
 
-### Computer Engineer | Technology Enthusiast | Lifelong Learner
+## Turning Curiosity Into Technology.
 
-I'm passionate about technology, problem-solving, and building solutions that make a meaningful impact. I enjoy exploring different areas of computing, experimenting with new technologies, and turning ideas into practical implementations.
+I enjoy exploring ideas, solving challenging problems, and building practical solutions through technology. This profile is a collection of my projects, experiments, and continuous learning across the evolving world of computing.
 
 ### Areas of Interest
 
