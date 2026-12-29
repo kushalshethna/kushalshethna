@@ -5,10 +5,11 @@
     src="https://capsule-render.vercel.app/api?type=waving&color=0:f8f5ef,50:e8dfcf,100:c9b895&height=145&section=header&text=Kushal%20Shethna&fontSize=44&fontColor=23395B&fontAlign=50&fontAlignY=42&font=Montserrat"
   />
 
-  <img
-    src="https://readme-typing-svg.demolab.com?font=Montserrat&weight=600&size=25&duration=5000&pause=2500&color=23395B&center=true&vCenter=true&width=900&height=50&lines=%F0%9F%92%BB+Computer+Engineer;%E2%9C%A8+Technology+Enthusiast;%F0%9F%A4%96+AI+%26+Machine+Learning+Explorer;%F0%9F%94%90+Cybersecurity+Enthusiast;%F0%9F%9A%80+Software+Developer"
-    alt="Professional titles"
-  />
+
+<img
+  src="https://readme-typing-svg.demolab.com?font=Montserrat&weight=600&size=23&duration=5000&pause=2500&color=23395B&center=true&vCenter=true&width=900&height=50&lines=%F0%9F%92%BB+Computer+Engineer;%E2%9C%A8+Technology+Enthusiast;%F0%9F%A4%96+AI+%26+Machine+Learning+Explorer;%F0%9F%94%90+Cybersecurity+Enthusiast;%F0%9F%9A%80+Software+Developer"
+  alt="Professional titles"
+/>
 </div>
 
 
