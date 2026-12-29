@@ -1,7 +1,9 @@
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:f8f5ef,50:e8dfcf,100:c9b895&height=180&section=header&animation=twinkling" />
-</div>
-<p align="center">
+  <img
+    width="100%"
+    src="https://capsule-render.vercel.app/api?type=waving&color=0:f8f5ef,50:e8dfcf,100:c9b895&height=180&section=header&text=Kushal%20Shethna&fontSize=42&fontColor=23395B&fontAlign=50&fontAlignY=42&animation=twinkling"
+  />
+</div><p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Segoe+UI&weight=600&size=28&duration=4000&pause=2500&color=23395B&center=true&vCenter=true&width=850&height=70&lines=Computer+Engineer;Technology+Enthusiast;AI+%26+Machine+Learning+Explorer;Cybersecurity+Enthusiast;Software+Developer" />
 </p>
 
