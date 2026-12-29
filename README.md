@@ -22,4 +22,4 @@ Learn continuously. Experiment thoughtfully. Build meaningfully.
 
 ### Let's Connect
 
-[LinkedIn](www.linkedin.com/in/kushal-shethna-35b197247) · [GitHub](https://github.com/kushalshethna)
+[LinkedIn](https://www.linkedin.com/in/kushal-shethna-35b197247/) · [GitHub](https://github.com/kushalshethna)
